@@ -1,3 +1,7 @@
+<img width="1420" height="661" alt="image" src="https://github.com/user-attachments/assets/5aea8407-00d7-48d5-8784-7351db4e6ebd" />
+<img width="1231" height="656" alt="image" src="https://github.com/user-attachments/assets/7bb16323-a198-4572-ba3c-4e4c51812a97" />
+<img width="1273" height="595" alt="image" src="https://github.com/user-attachments/assets/c908f716-8e02-4d21-8fca-a8b37210497b" />
+
 # Secure Banking Service — CoreWCF с JWT-аутентификацией и ролевой авторизацией
 
 ## Описание
